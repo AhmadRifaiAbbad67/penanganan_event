@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>onkeydown</title>
+</head>
+<body>
+    <p>Type apa saja di dalam text field</p>
+
+<input type="text" onkeydown="keydown()">
+
+<p id="demo"></p>
+
+<script>
+    function keydown() {
+        document.getElementById("demo").innerHTML = 
+        "type";
+    }
+</script>
+</body>
+</html>

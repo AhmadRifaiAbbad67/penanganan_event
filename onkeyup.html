@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>onkeyup</title>
+</head>
+<body>
+    <p>Fungsi ini akan menghubah text di dalam text field menjadi kapital</p>
+    input teks <input type="text" id="fname" onkeyup="myfunction()">
+    
+<script>
+    function myfunction(){
+        let x = document.getElementById("fname");
+        x.value = x.value.toUpperCase();
+    }
+</script>
+</body>
+</html> 

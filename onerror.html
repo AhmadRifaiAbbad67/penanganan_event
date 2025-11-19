@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>onerror</title>
+</head>
+<body>
+    <!-- kalau gambar tidak bisa di load, maka akan muncul alert error -->
+<img src="image.jpg" onerror="error()">
+
+<p>Fungsi akan ada saat gambar error</p>
+
+<script>
+    function error() {
+        alert('gambar tidak dapat dimuat');
+    }
+</script>
+</body>
+</html>

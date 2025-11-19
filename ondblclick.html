@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ondblclick</title>
+</head>
+<body>
+    <!-- saat paragraf di double click, maka akan muncul "text baru" -->
+<script>
+    function klik_dbl() {
+        document.getElementById("print_text").innerHTML += " lol ";
+    }
+</script>
+
+<p ondblclick="klik_dbl()">Double click teks ini</p>
+<p id="print_text"></p>
+</body>
+</html>

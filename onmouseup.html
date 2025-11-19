@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>onmouseup</title>
+</head>
+<body>
+    <!-- sama seperti omnousedown -->
+    <p>Click the text below!</p>
+<p id="myp" onmousedown="mouseDown()" onmouseup="mouseUp()">
+fungsi mouseDown() ke warna kuning.
+fungsi mouseUp() ke warna ungu.
+</p>
+
+<script>
+function mouseDown() {
+    document.getElementById("myp").style.color = "yellow";
+}
+
+function mouseUp() {
+    document.getElementById("myp").style.color = "purple";
+}
+</script>
+</body>
+</html>

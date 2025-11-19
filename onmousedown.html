@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>onmousedown</title>
+</head>
+<body>
+    <!-- warna teks akan berubah saat di klik dan tahan -->
+<p>klik dan tahan teks untuk mengubah warna teks</p>
+
+<p id="lol" onmousedown="mouseDown()" onmouseup="mouseUp()">
+Saat mouse di tahan, warna akan berubah menjadi kuning.
+Saat mouse di lepas warna akan berubah menjadi ungu.
+</p>
+
+<script>
+function mouseDown() { // meruba teks menjadi merah saat ditahan
+    document.getElementById("lol").style.color = "yellow";
+}
+
+function mouseUp() { // meruba teks menjadi biru saat dilepas
+    document.getElementById("lol").style.color = "purple";
+}
+</script>
+
+</body>
+</html>
